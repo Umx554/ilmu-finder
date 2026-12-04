@@ -1,11 +1,14 @@
 {
  "allconferencealert.com": {
-  "events": 1,
+  "events": 4,
   "first_seen": "2026-11-27",
   "ids": [
-   "3afccd08f6a3"
+   "3afccd08f6a3",
+   "bfd8cef8af09",
+   "063e47013882",
+   "59210c2929cc"
   ],
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-04"
  },
  "allconferencealert.net": {
   "events": 1,
@@ -14,6 +17,14 @@
    "560bd218d55a"
   ],
   "last_seen": "2026-11-27"
+ },
+ "conferencealerts.co.in": {
+  "events": 1,
+  "first_seen": "2026-12-04",
+  "ids": [
+   "d1e93aa5ec3b"
+  ],
+  "last_seen": "2026-12-04"
  },
  "conferenceinmalaysia.com": {
   "events": 1,
@@ -24,13 +35,14 @@
   "last_seen": "2026-11-27"
  },
  "easychair.org": {
-  "events": 2,
+  "events": 3,
   "first_seen": "2026-11-22",
   "ids": [
    "bf334afa9b78",
-   "1ae352590ab7"
+   "1ae352590ab7",
+   "4a04738763a8"
   ],
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-04"
  },
  "facebook.com": {
   "events": 10,
@@ -50,7 +62,7 @@
   "last_seen": "2026-11-27"
  },
  "instagram.com": {
-  "events": 11,
+  "events": 12,
   "first_seen": "2026-11-22",
   "ids": [
    "c785eec31430",
@@ -63,9 +75,18 @@
    "3d7f452adce5",
    "caf8077bb21b",
    "1e6cdc6ca8f6",
-   "9c67023917cf"
+   "9c67023917cf",
+   "1d6fcced11fa"
   ],
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-12-04"
+ },
+ "iser.org.in": {
+  "events": 1,
+  "first_seen": "2026-12-04",
+  "ids": [
+   "560bd218d55a"
+  ],
+  "last_seen": "2026-12-04"
  },
  "islamicft.com": {
   "events": 1,
@@ -74,6 +95,15 @@
    "2501f363aad8"
   ],
   "last_seen": "2026-11-27"
+ },
+ "networks.h-net.org": {
+  "events": 2,
+  "first_seen": "2026-12-04",
+  "ids": [
+   "9c8c17f705a0",
+   "6f9f7e357089"
+  ],
+  "last_seen": "2026-12-04"
  },
  "selangorbar.org": {
   "events": 1,
