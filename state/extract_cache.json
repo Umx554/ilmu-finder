@@ -11,13 +11,13 @@
  },
  "https://allconferencealert.com/malaysia/islamic-studies": {
   "events": [],
-  "hash": "a000b8949de458db",
-  "ts": "2026-12-11"
+  "hash": "036eeca4de65559c",
+  "ts": "2026-12-26"
  },
  "https://allconferencealert.net/cities/kuala-lumpur/islamic-studies": {
   "events": [],
-  "hash": "3c328fbd470d26a9",
-  "ts": "2026-12-11"
+  "hash": "f30f51e77d3e94f6",
+  "ts": "2026-12-26"
  },
  "https://allconferencealert.net/cities/kuala-lumpur/islamic-studies/january": {
   "events": [
@@ -399,8 +399,8 @@
     "venue": null
    }
   ],
-  "hash": "4a724540357ba584",
-  "ts": "2026-12-18"
+  "hash": "f782b7a8e9a742cf",
+  "ts": "2026-12-26"
  },
  "https://conferenceinmalaysia.com/event-icicsid-kuala-lumpur-my-202612-101043662": {
   "events": [
@@ -738,6 +738,62 @@
   ],
   "hash": "68e54d9014a3477f",
   "ts": "2026-11-22"
+ },
+ "https://facebook.com/anantow1/posts/skedul-pesantren-kilat-usia-senja-gua-hiro-desember-2026-januari-2027-a-angkata/10236726642413400": {
+  "events": [
+   {
+    "address": "Dukuh Kisik, kel. Banjararum, Kec. Kalibawang, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta 55672",
+    "city": "Yogyakarta",
+    "confidence": "medium",
+    "date_evidence": "Tgl. 22,23,24, Desember 2026",
+    "end_date": "2026-12-24",
+    "end_time": "13:00",
+    "event_type": "pesantren",
+    "in_klang_valley": false,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "Malay",
+    "organizer": "Ananto Wibowo",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [],
+    "start_date": "2026-12-22",
+    "start_time": "13:00",
+    "state": "Daerah Istimewa Yogyakarta",
+    "time_note": null,
+    "title": "Pesantren Kilat Usia Senja GUA HIRO – Angkatan 73/RAJAB",
+    "topic": "Pesantren Kilat Usia Senja",
+    "venue": "Pondok Pesantren Usia Senja GUA HIRO"
+   },
+   {
+    "address": "Dukuh Kisik, kel. Banjararum, Kec. Kalibawang, Kabupaten Kulon Progo, Daerah Istimewa Yogyakarta 55672",
+    "city": "Yogyakarta",
+    "confidence": "medium",
+    "date_evidence": "Tgl. 21,22,23 Januari 2027",
+    "end_date": "2027-01-23",
+    "end_time": "13:00",
+    "event_type": "pesantren",
+    "in_klang_valley": false,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "Malay",
+    "organizer": "Ananto Wibowo",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [],
+    "start_date": "2027-01-21",
+    "start_time": "13:00",
+    "state": "Daerah Istimewa Yogyakarta",
+    "time_note": null,
+    "title": "Pesantren Kilat Usia Senja GUA HIRO – Angkatan 74/SYA'BAN",
+    "topic": "Pesantren Kilat Usia Senja",
+    "venue": "Pondok Pesantren Usia Senja GUA HIRO"
+   }
+  ],
+  "hash": "8fd1f1841af87e52",
+  "ts": "2026-12-26"
  },
  "https://facebook.com/apium2021/posts/call-for-papers-ivcijp-2026-online-conference-researchers-academics-and-students/1172405658455180": {
   "events": [],
@@ -1326,6 +1382,11 @@
   "hash": "5667755635a67b12",
   "ts": "2026-11-27"
  },
+ "https://fai.unimma.ac.id/jadwal-seminar-proposal-skripsi-periode-januari-2026": {
+  "events": [],
+  "hash": "2430c4ab767c6d6e",
+  "ts": "2026-12-26"
+ },
  "https://faithevents.asia": {
   "events": [],
   "hash": "967ad915c16f1f4e",
@@ -1360,6 +1421,11 @@
   "events": [],
   "hash": "45cce8112707492a",
   "ts": "2026-12-11"
+ },
+ "https://ihu.edu.tr/en/events": {
+  "events": [],
+  "hash": "7ea1321f759fa8a9",
+  "ts": "2026-12-26"
  },
  "https://ikim.gov.my/en/19-november-2026-khamis-konvensyen-institusi-amal-islam-2026-peringkat-kebangsaan": {
   "events": [
@@ -1396,6 +1462,37 @@
   "events": [],
   "hash": "f7302efcd329ca8c",
   "ts": "2026-12-18"
+ },
+ "https://instagram.com/inceif_university?hl=en": {
+  "events": [
+   {
+    "address": null,
+    "city": "Kuala Lumpur",
+    "confidence": "high",
+    "date_evidence": "Date: 26–27 January 2027",
+    "end_date": "2027-01-27",
+    "end_time": null,
+    "event_type": "conference",
+    "in_klang_valley": true,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "English",
+    "organizer": "INCEIF University",
+    "price_text": null,
+    "registration_url": "https://governanceconf.mercy.org.my/participant/authentication/register",
+    "speakers": [],
+    "start_date": "2027-01-26",
+    "start_time": null,
+    "state": "Selangor",
+    "time_note": null,
+    "title": "GAC2027",
+    "topic": "Data governance in Islamic social finance, National Social Economy Policy, humanitarian accountability, ethical finance",
+    "venue": "Asia School of Business (ASB)"
+   }
+  ],
+  "hash": "d00ef218205eb01c",
+  "ts": "2026-12-26"
  },
  "https://instagram.com/p/DRyYmSJj61d": {
   "events": [
@@ -1437,8 +1534,8 @@
  },
  "https://instagram.com/p/DTh4SNPE5qO": {
   "events": [],
-  "hash": "fb1b845e72e30370",
-  "ts": "2026-12-04"
+  "hash": "79f3656545d6167f",
+  "ts": "2026-12-26"
  },
  "https://instagram.com/p/DUKJ9yLkWcK": {
   "events": [
@@ -1503,6 +1600,11 @@
   ],
   "hash": "9a347e3a613bb123",
   "ts": "2026-11-27"
+ },
+ "https://instagram.com/p/DWvsGaFEuve": {
+  "events": [],
+  "hash": "d42cbc4f0319cbd1",
+  "ts": "2026-12-26"
  },
  "https://instagram.com/p/DXg3_QYAt3B": {
   "events": [],
@@ -1881,6 +1983,39 @@
   "events": [],
   "hash": "8931f481c040dcb9",
   "ts": "2026-12-11"
+ },
+ "https://instagram.com/p/Dgs_DL4RVt7": {
+  "events": [
+   {
+    "address": null,
+    "city": null,
+    "confidence": "medium",
+    "date_evidence": "Tuesday, December 15, 2026",
+    "end_date": "2026-12-15",
+    "end_time": null,
+    "event_type": "seminar",
+    "in_klang_valley": null,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": true,
+    "language": "English",
+    "organizer": "Virtual Islamic Art History Seminar Series (VIAHSS)",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [
+     "Kianoosh Motaghedi"
+    ],
+    "start_date": "2026-12-15",
+    "start_time": "12:00",
+    "state": null,
+    "time_note": null,
+    "title": "Cuneiform on the Loom: Furṣat al-Dawla Shirazi’s Persepolis Carpet as a Qajar Cultural Manifesto",
+    "topic": "Islamic art history focusing on Qajar cultural manifesto through carpet design",
+    "venue": null
+   }
+  ],
+  "hash": "9efeb55e1e610e48",
+  "ts": "2026-12-26"
  },
  "https://instagram.com/reel/DSR_uhQDFYb": {
   "events": [
@@ -2446,8 +2581,8 @@
   "events": [
    {
     "address": null,
-    "city": null,
-    "confidence": "medium",
+    "city": "Nilai",
+    "confidence": "high",
     "date_evidence": "4–6 Disember 2026",
     "end_date": "2026-12-06",
     "end_time": null,
@@ -2456,47 +2591,47 @@
     "is_free": null,
     "is_islamic": true,
     "is_online": false,
-    "language": "Malay",
-    "organizer": "USIM",
+    "language": null,
+    "organizer": null,
     "price_text": null,
     "registration_url": "https://wa.me/601131780755",
     "speakers": [],
     "start_date": "2026-12-04",
     "start_time": null,
-    "state": null,
+    "state": "Negeri Sembilan",
     "time_note": null,
     "title": "SMART QIYADI OHSEM 4.0 (USIM)",
-    "topic": "Qiyadi program for children 7–12 years",
+    "topic": "Islamic qiyadi program for children aged 7–12",
     "venue": "KITM USIM"
    },
    {
     "address": null,
     "city": "Seremban",
     "confidence": "medium",
-    "date_evidence": "28 Disember 2026 – 1 Januari 2027",
+    "date_evidence": "Minggu 1: 7 – 11 Disember 2026 ... Minggu 4: 28 Disember 2026 – 1 Januari 2027",
     "end_date": "2027-01-01",
-    "end_time": "16:00",
+    "end_time": null,
     "event_type": "camp",
     "in_klang_valley": false,
     "is_free": false,
     "is_islamic": true,
     "is_online": false,
-    "language": "Malay",
+    "language": null,
     "organizer": null,
-    "price_text": "RM160",
+    "price_text": "RM160 per person – EARLY BIRD",
     "registration_url": null,
     "speakers": [],
-    "start_date": "2026-12-28",
-    "start_time": "08:00",
+    "start_date": "2026-12-07",
+    "start_time": null,
     "state": "Negeri Sembilan",
     "time_note": null,
     "title": "FULL DAYS CAMP SIRI 4.0 (Seremban)",
-    "topic": "Bengkel Wuduk & Solat, creative activities for children",
+    "topic": "Children's camp with Islamic activities including wudu and solat",
     "venue": "Rumah Laman Villa Lavender Heights"
    }
   ],
-  "hash": "650c41a24fa5ef9b",
-  "ts": "2026-12-18"
+  "hash": "a1f07565af042661",
+  "ts": "2026-12-26"
  },
  "https://kmeducationhub.de/international-conference-on-information-retrieval-and-knowledge-management-camp": {
   "events": [],
@@ -3342,6 +3477,42 @@
   "hash": "baa40712915bc337",
   "ts": "2026-12-18"
  },
+ "https://youtube.com/watch?v=DLomfyleNfg": {
+  "events": [
+   {
+    "address": null,
+    "city": "Zamboanga City",
+    "confidence": "medium",
+    "date_evidence": "Dec. 12, 2026",
+    "end_date": "2026-12-12",
+    "end_time": "11:30",
+    "event_type": "seminar",
+    "in_klang_valley": false,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": null,
+    "organizer": "Sabiel Al-Mohtadeen Foundation Inc",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [],
+    "start_date": "2026-12-12",
+    "start_time": "08:00",
+    "state": null,
+    "time_note": null,
+    "title": "Islamic Seminar",
+    "topic": "Islamic Seminar",
+    "venue": "Suterville"
+   }
+  ],
+  "hash": "98ca2d253c0fcf84",
+  "ts": "2026-12-26"
+ },
+ "https://youtube.com/watch?v=MkIZr4A5AhI": {
+  "events": [],
+  "hash": "e88e456cfb36983b",
+  "ts": "2026-12-26"
+ },
  "https://youtube.com/watch?v=Pi8-WPfLgJU": {
   "events": [],
   "hash": "b83424bf2b93ddc9",
@@ -3415,5 +3586,36 @@
   ],
   "hash": "98d140e067e17565",
   "ts": "2026-12-18"
+ },
+ "https://youtube.com/watch?v=wPItZmdOmPM": {
+  "events": [
+   {
+    "address": null,
+    "city": "Kuala Lumpur",
+    "confidence": "high",
+    "date_evidence": "Tarikh 18 Disember 2026 (Jumaat)",
+    "end_date": "2026-12-18",
+    "end_time": "23:00",
+    "event_type": "munajat",
+    "in_klang_valley": true,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "Malay",
+    "organizer": "MyJAKIM",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [],
+    "start_date": "2026-12-18",
+    "start_time": "17:00",
+    "state": "Selangor",
+    "time_note": null,
+    "title": "Kuala Lumpur Bermunajat 2026",
+    "topic": "Zikir dan munajat bersama umat Islam di Kuala Lumpur",
+    "venue": "Dataran Merdeka"
+   }
+  ],
+  "hash": "b053c1bbe68ff0b9",
+  "ts": "2026-12-26"
  }
 }
