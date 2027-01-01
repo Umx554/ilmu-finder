@@ -4,15 +4,15 @@
   "hash": "ac8f4b486ef86e39",
   "ts": "2026-12-18"
  },
- "https://aibim.com/storage/asset/61/Annual-Report-2025-2026.pdf": {
+ "https://allconferencealert.com/kuala-lumpur/banking-and-finance": {
   "events": [],
-  "hash": "5d32c12f6385ea00",
-  "ts": "2026-11-27"
+  "hash": "b8563c404d9c3eba",
+  "ts": "2027-01-02"
  },
  "https://allconferencealert.com/malaysia/islamic-studies": {
   "events": [],
-  "hash": "036eeca4de65559c",
-  "ts": "2026-12-26"
+  "hash": "d8d9f3769fec5ef1",
+  "ts": "2027-01-02"
  },
  "https://allconferencealert.net/cities/kuala-lumpur/islamic-studies": {
   "events": [],
@@ -100,37 +100,6 @@
   "hash": "046aff59a12b7876",
   "ts": "2026-12-18"
  },
- "https://allconferencealert.net/eventdetails?id=101039776": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "5th December 2026 to 6th December 2026",
-    "end_date": "2026-12-06",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-05",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "International Conference on Islamic Economics and Finance (ICIEF-2026)",
-    "topic": "Islamic Economics and Finance",
-    "venue": null
-   }
-  ],
-  "hash": "3558a7da999381c4",
-  "ts": "2026-11-22"
- },
  "https://allconferencealert.net/indonesia/islamic-studies/december": {
   "events": [],
   "hash": "e5b60f721cbab674",
@@ -187,15 +156,15 @@
   "hash": "055d1704a9de9d8f",
   "ts": "2026-12-11"
  },
+ "https://bernama.com/en/general/news.php?id=2573828": {
+  "events": [],
+  "hash": "bcd21b7cfe69838d",
+  "ts": "2027-01-02"
+ },
  "https://bernama.com/en/general/news.php?id=2604206": {
   "events": [],
   "hash": "0f8368256ff2a20e",
   "ts": "2026-12-11"
- },
- "https://bnm.gov.my": {
-  "events": [],
-  "hash": "d43bbc711f9e1fd0",
-  "ts": "2026-11-22"
  },
  "https://cahaya.kompas.com/aktual/26L02110355090/bukan-cuma-tempat-ibadah-masjid-bakal-layani-pemudik-saat-libur-nataru-2027": {
   "events": [],
@@ -258,37 +227,6 @@
   "hash": "d815f0770ee590d2",
   "ts": "2026-12-04"
  },
- "https://conferencealert.com/eventdetail/2592343": {
-  "events": [
-   {
-    "address": null,
-    "city": "George Town",
-    "confidence": "medium",
-    "date_evidence": "26th December 2026",
-    "end_date": "2026-12-26",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": false,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "International Conference on Religion and Islamic Studies",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-26",
-    "start_time": null,
-    "state": "Penang",
-    "time_note": null,
-    "title": "International Conference on Religion and Islamic Studies (ICRIS 2026)",
-    "topic": "Islamic studies and religion",
-    "venue": null
-   }
-  ],
-  "hash": "0978dbaf37a341d8",
-  "ts": "2026-11-27"
- },
  "https://conferencealert.com/islamic-studies": {
   "events": [],
   "hash": "5264ee884eec814a",
@@ -324,11 +262,6 @@
   ],
   "hash": "3be063a6d946b7a1",
   "ts": "2026-12-04"
- },
- "https://conferencealerts.co.in/indonesia/islamic-studies/november": {
-  "events": [],
-  "hash": "0d121b41629058b9",
-  "ts": "2026-11-27"
  },
  "https://conferenceinc.net/conferences/malaysia/kuala-lumpur": {
   "events": [],
@@ -371,72 +304,25 @@
   "hash": "4f78b9c0ae27cfe0",
   "ts": "2026-12-11"
  },
- "https://conferenceindex.org/event/international-conference-on-islamic-finance-icif-2026-december-cairo-eg": {
-  "events": [
-   {
-    "address": null,
-    "city": "Cairo",
-    "confidence": "high",
-    "date_evidence": "December 17-18, 2026",
-    "end_date": "2026-12-18",
-    "end_time": null,
-    "event_type": "Conference",
-    "in_klang_valley": false,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "World Academy of Science, Engineering and Technology",
-    "price_text": null,
-    "registration_url": "https://waset.org/islamic-finance-conference-in-december-2026-in-cairo?utm_source=conferenceindex&utm_medium=referral&utm_campaign=listing",
-    "speakers": [],
-    "start_date": "2026-12-17",
-    "start_time": null,
-    "state": "Egypt",
-    "time_note": null,
-    "title": "International Conference on Islamic Finance ICIF",
-    "topic": "Product development and Implementation of Islamic financial products; Ensuring Shariah compliance in Islamic financial instruments; Sukuk development, issues and challenges; Corporate governance for Islamic finance industry",
-    "venue": null
-   }
-  ],
-  "hash": "f782b7a8e9a742cf",
-  "ts": "2026-12-26"
- },
- "https://conferenceinmalaysia.com/event-icicsid-kuala-lumpur-my-202612-101043662": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "high",
-    "date_evidence": "Saturday, December 5, 2026 to Sunday, December 6, 2026",
-    "end_date": "2026-12-06",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-05",
-    "start_time": null,
-    "state": "Kuala Lumpur",
-    "time_note": null,
-    "title": "International Conference on Islamic Cultural Studies and Interfaith ...",
-    "topic": "Islamic Cultural Studies and Interfaith",
-    "venue": "AC Hotel by Marriott Kuala Lumpur"
-   }
-  ],
-  "hash": "51857eb13cbcb823",
-  "ts": "2026-11-27"
- },
- "https://currencyresearch.com/the-asia-cash-cycle-seminar": {
+ "https://conferenceindex.org/event/international-conference-on-islamic-banking-finance-and-commerce-icibfc-2026-november-jeddah-sa": {
   "events": [],
-  "hash": "9e7a864250f5a134",
-  "ts": "2026-11-27"
+  "hash": "998b5b19085cb519",
+  "ts": "2027-01-02"
+ },
+ "https://conferenceindex.org/event/international-conference-on-islamic-finance-icif-2026-december-cairo-eg": {
+  "events": [],
+  "hash": "4dccf0dc6dc57083",
+  "ts": "2027-01-02"
+ },
+ "https://cqu.co.id/sktm-untuk-kip-kuliah-2027-bisa-diurus-mulai-1-januari-2027-ini-syarat-dan-dokumen-pendukungnya": {
+  "events": [],
+  "hash": "e530b108ff012f70",
+  "ts": "2027-01-02"
+ },
+ "https://detik.com/hikmah/khazanah/d-8817245/masjid-istiqlal-gelar-muhasabah-akhir-tahun-2026-gratis-untuk-umum": {
+  "events": [],
+  "hash": "6520f1ba1f54be32",
+  "ts": "2027-01-02"
  },
  "https://easychair.org/cfp/iman2026": {
   "events": [
@@ -469,10 +355,10 @@
   "hash": "ae0e738a08f8fbdf",
   "ts": "2026-12-04"
  },
- "https://ejournal.uit-lirboyo.ac.id/index.php/mujalasat/article/view/8410": {
+ "https://ecentral.my/cuti-panjang-2027": {
   "events": [],
-  "hash": "87646fa3f79d5960",
-  "ts": "2026-11-22"
+  "hash": "a89f67469ee25ec4",
+  "ts": "2027-01-02"
  },
  "https://en.abna24.com/news/1896307/Iranian-Fiqh-Delegation-Takes-Active-Role-in-First-Day-of-27th": {
   "events": [],
@@ -483,16 +369,6 @@
   "events": [],
   "hash": "e443a8ac42f2fc33",
   "ts": "2026-12-18"
- },
- "https://en.wikipedia.org/wiki/December_11": {
-  "events": [],
-  "hash": "961d703f4c139bb3",
-  "ts": "2026-11-22"
- },
- "https://en.wikipedia.org/wiki/Shah_Alam": {
-  "events": [],
-  "hash": "ee0856b049a4080f",
-  "ts": "2026-11-27"
  },
  "https://eventbrite.com/e/entrepreneur-summit-malaysia-tickets-2004118277718": {
   "events": [],
@@ -519,146 +395,10 @@
   "hash": "c7d3454a6277dbbd",
   "ts": "2026-12-11"
  },
- "https://facebook.com/Baitussaadah/posts/spend-time-with-your-family-this-school-holiday-in-malaysia-combine-travel-vacat/1545543974287450": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kota Damansara",
-    "confidence": "medium",
-    "date_evidence": "19th – 30th December 2026",
-    "end_date": "2026-12-30",
-    "end_time": null,
-    "event_type": "course",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "Saadah",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Prof. Dr. Sheikh Omar Kalash"
-    ],
-    "start_date": "2026-12-19",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "Islamic family course Malaysia 2026",
-    "topic": "Family and Islamic teachings",
-    "venue": null
-   }
-  ],
-  "hash": "3a164c8b09ce5e04",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/Baitussaadah/videos/spend-time-with-your-family-this-school-holiday-in-malaysia%EF%B8%8Fcombine-travel-vacat/3082292818829312": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "runs from November 28th to December 8th, 2026",
-    "end_date": "2026-12-08",
-    "end_time": null,
-    "event_type": "course",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-28",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Islamic Family Course Malaysia 2026",
-    "topic": "Family and Islamic teachings",
-    "venue": "Baitussaadah"
-   }
-  ],
-  "hash": "012e4b0c2c26c9bd",
-  "ts": "2026-11-22"
- },
  "https://facebook.com/CollegeOfIslamicStudies/posts/call-for-papers-9th-international-conference-on-islamic-finance-and-economy-icif/1592967632839928": {
   "events": [],
   "hash": "1de13546390966f6",
   "ts": "2026-12-04"
- },
- "https://facebook.com/KPDNPerak/videos/international-innovation-in-multimedia-and-creative-competition-2026-iimacc-2026/1856208162241050": {
-  "events": [],
-  "hash": "41a0d4de545a720f",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/MajlisTalimAnNur/posts/%F0%9D%90%92%F0%9D%90%82%F0%9D%90%87%F0%9D%90%8E%F0%9D%90%8B%F0%9D%90%80%F0%9D%90%91%F0%9D%90%8B%F0%9D%90%98-%F0%9D%90%91%F0%9D%90%84%F0%9D%90%80%F0%9D%90%83%F0%9D%90%88%F0%9D%90%8D%F0%9D%90%86-%F0%9D%90%92%F0%9D%90%84%F0%9D%90%92%F0%9D%90%92%F0%9D%90%88%F0%9D%90%8E%F0%9D%90%8D-%F0%9D%90%80%F0%9D%90%8B-%E1%B8%A5%F0%9D%90%94%F0%9D%90%89%F0%9D%90%80%F0%9D%90%89-%F0%9D%90%80%F0%9D%90%8B-%F0%9D%90%81%F0%9D%90%80%F0%9D%90%98%F0%9D%90%98%F0%9D%90%88%F0%9D%90%8D%C4%81%F0%9D%90%93-%F0%9D%90%85%C4%AB-%F0%9D%90%88%F0%9D%90%93%F0%9D%90%87%F0%9D%90%81%C4%81%F0%9D%90%93-%F0%9D%90%80%F0%9D%90%8B-%F0%9D%90%8A%F0%9D%90%80%F0%9D%90%91%C4%81%F0%9D%90%8C%C4%81%F0%9D%90%93majlis-ta%CA%BFlim/1529621042545748": {
-  "events": [],
-  "hash": "f8d2f477eb3f29cc",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/MalaysianBar/posts/circular-no-3792026-save-the-date-islamic-finance-symposium-2026-10-dec-2026-cli/1514927757333669": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "25–26 November 2026",
-    "end_date": "2026-11-26",
-    "end_time": null,
-    "event_type": "forum",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-25",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "21st International Shariah Scholars Forum in Islamic Finance (ISSF 2026)",
-    "topic": "Islamic Finance",
-    "venue": "Imperial Lexis Kuala"
-   }
-  ],
-  "hash": "cf468482868f56f6",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/MyJAKIMmalaysia/posts/11-days-to-go-iifa-2026-the-countdown-begins-malaysia-will-proudly-host-the-27th/1642860901218207": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "30th January – 1st. NOVEMBER",
-    "end_date": "2026-12-01",
-    "end_time": null,
-    "event_type": "convention",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": "English",
-    "organizer": "MyJAKIM Malaysia",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Malaysia's largest English Islamic convention",
-    "topic": "English Islamic convention with a Special Tausiyah on Madkhal Sahih",
-    "venue": null
-   }
-  ],
-  "hash": "eafea9138632a7eb",
-  "ts": "2026-11-27"
  },
  "https://facebook.com/MyJAKIMmalaysia/posts/the-27th-the-session-of-the-council-of-the-international-islamic-fiqh-academy-ii/1655566866614277": {
   "events": [],
@@ -674,70 +414,6 @@
   "events": [],
   "hash": "ee3253f39e7f07f7",
   "ts": "2026-12-18"
- },
- "https://facebook.com/YayasanTalimOfficialPage/posts/special-lecture-yayasan-talim-day-1before-wealth-become-fire-by-sheikh-dr-sajid-/1658644736303870": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "SATURDAY | 21st NOVEMBER 2026",
-    "end_date": "2026-11-21",
-    "end_time": null,
-    "event_type": "lecture",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Yayasan Ta'lim",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Sheikh Dr. Sajid Umar"
-    ],
-    "start_date": "2026-11-21",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "DAY 1 'Before Wealth Become Fire' by Sheikh Dr. Sajid Umar",
-    "topic": "Before Wealth Become Fire",
-    "venue": null
-   }
-  ],
-  "hash": "db889e292045727b",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/akademijawi/posts/%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%96%F0%9D%97%A7%F0%9D%97%A8%F0%9D%97%A5%F0%9D%97%98-%F0%9D%97%A6%F0%9D%97%98%F0%9D%97%A5%F0%9D%97%9C%F0%9D%97%98%F0%9D%97%A6-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-%F0%9D%97%A3%F0%9D%97%A5%F0%9D%97%A2%F0%9D%97%95%F0%9D%97%9F%F0%9D%97%98%F0%9D%97%A0-%F0%9D%97%A2%F0%9D%97%99-%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98-%F0%9D%97%9F%F0%9D%97%A2%F0%9D%97%A6%F0%9D%97%A6-%F0%9D%97%A2%F0%9D%97%99-%F0%9D%97%94%F0%9D%97%97%F0%9D%97%94%F0%9D%97%95-%F0%9D%97%94%F0%9D%97%A1%F0%9D%97%97-%F0%9D%97%A2%F0%9D%97%A7%F0%9D%97%9B%F0%9D%97%98%F0%9D%97%A5-%F0%9D%97%9C%F0%9D%97%A6%F0%9D%97%A6%F0%9D%97%A8%F0%9D%97%98%F0%9D%97%A6tadib-internation/2009528863696298": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "29 November 2026",
-    "end_date": "2026-11-29",
-    "end_time": "11:00",
-    "event_type": "lecture",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "Akademi Jawi Malaysia",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-29",
-    "start_time": "09:00",
-    "state": null,
-    "time_note": null,
-    "title": "Lecture Series",
-    "topic": "Lecture series",
-    "venue": null
-   }
-  ],
-  "hash": "68e54d9014a3477f",
-  "ts": "2026-11-22"
  },
  "https://facebook.com/anantow1/posts/skedul-pesantren-kilat-usia-senja-gua-hiro-desember-2026-januari-2027-a-angkata/10236726642413400": {
   "events": [
@@ -795,26 +471,6 @@
   "hash": "8fd1f1841af87e52",
   "ts": "2026-12-26"
  },
- "https://facebook.com/apium2021/posts/call-for-papers-ivcijp-2026-online-conference-researchers-academics-and-students/1172405658455180": {
-  "events": [],
-  "hash": "1191a6b8c91d6db3",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/darularqam.sg/posts/symphony-of-faith-2026convert-stories-tools-to-grow-as-a-muslim-and-patience-for/1568820861952534": {
-  "events": [],
-  "hash": "284aace2ac282a4d",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/faitheventsmy/videos/missed-novembers-event-takde-hal-december-adasee-you-there-faithevents-islamicev/1625310552724908": {
-  "events": [],
-  "hash": "5a5ca4ef8891559b",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/faitheventsmy/videos/some-things-just-hit-different-when-these-three-are-together-dont-miss-out-catch/1595638308539252": {
-  "events": [],
-  "hash": "061b40d01b898a60",
-  "ts": "2026-11-22"
- },
  "https://facebook.com/faitheventsmy/videos/youve-been-reminded-dont-miss-out-to-watch-mufti-menk-on-stage-once-again-this-d/1132764823056101": {
   "events": [
    {
@@ -847,68 +503,6 @@
   ],
   "hash": "1ec245d2ab228be9",
   "ts": "2026-12-11"
- },
- "https://facebook.com/globalehsanreliefmalaysia/videos/what-if-the-story-of-prophet-yusuf-as-could-change-the-way-you-see-your-own-jour/1665800351883234": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "high",
-    "date_evidence": "November 28, 2026",
-    "end_date": "2026-11-28",
-    "end_time": null,
-    "event_type": "event",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-28",
-    "start_time": null,
-    "state": "Kuala Lumpur",
-    "time_note": null,
-    "title": "Dream to Destiny",
-    "topic": "Story of Prophet Yusuf (AS)",
-    "venue": "Menara KL33"
-   }
-  ],
-  "hash": "74fcc51f5ebb1ad7",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/groups/1046576693230474/posts/1844661160088686": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "9-10 December 2026",
-    "end_date": "2026-12-10",
-    "end_time": null,
-    "event_type": "daurah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Daurah Anak Soleh 2026",
-    "topic": "Islamic life skills for children",
-    "venue": null
-   }
-  ],
-  "hash": "9745aee38db97e1a",
-  "ts": "2026-11-27"
  },
  "https://facebook.com/groups/1596682224215094/posts/2262108984339078": {
   "events": [],
@@ -971,70 +565,6 @@
   "hash": "34c17a154ebd9d62",
   "ts": "2026-12-11"
  },
- "https://facebook.com/groups/2329657010716474/posts/3205224776493022": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "5 December 2026",
-    "end_date": "2026-12-05",
-    "end_time": null,
-    "event_type": "ceramah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Mufti Menk"
-    ],
-    "start_date": "2026-12-05",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Talk with Mufti Menk",
-    "topic": null,
-    "venue": null
-   }
-  ],
-  "hash": "bc994fc91038791b",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/groups/247310550051066/posts/1618003409648433": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "9-10 December 2026",
-    "end_date": "2026-12-10",
-    "end_time": null,
-    "event_type": "daurah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Daurah Anak Soleh 2026",
-    "topic": "Religious education for children ages 6-15",
-    "venue": "Masjid Al-Husna"
-   }
-  ],
-  "hash": "1fa169be4b9f5835",
-  "ts": "2026-11-22"
- },
  "https://facebook.com/groups/2720662564788370/posts/3511348789053073": {
   "events": [
    {
@@ -1068,319 +598,119 @@
   "hash": "bffd568484e5324e",
   "ts": "2026-12-18"
  },
- "https://facebook.com/groups/5096658400357940/posts/29813316808265423": {
-  "events": [
-   {
-    "address": "Bandar Sunway",
-    "city": "Sunway",
-    "confidence": "medium",
-    "date_evidence": "9-10 December 2026",
-    "end_date": "2026-12-10",
-    "end_time": null,
-    "event_type": "daurah",
-    "in_klang_valley": true,
-    "is_free": false,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": "RM100 per child",
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "Daurah Anak Soleh 2026",
-    "topic": "Islamic education for children ages 6–15",
-    "venue": "Masjid Al-Husna"
-   }
-  ],
-  "hash": "e3c1aee780c6c675",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/groups/703366018095804/posts/1427808585651540": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "Date: 9-10 December 2026",
-    "end_date": "2026-12-10",
-    "end_time": null,
-    "event_type": "daurah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "Malay",
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Daurah Anak Soleh 2026",
-    "topic": "Islamic and character‑building camp for children aged 6–15",
-    "venue": "Masjid Al-Husna"
-   }
-  ],
-  "hash": "5caea702fdcd8ea3",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/groups/buddisti/posts/10166045756156064": {
-  "events": [
-   {
-    "address": null,
-    "city": "Gombak",
-    "confidence": "medium",
-    "date_evidence": "3 DECEMBER 2026 THURSDAY",
-    "end_date": "2026-12-03",
-    "end_time": "16:30",
-    "event_type": "seminar",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-03",
-    "start_time": "14:30",
-    "state": "Selangor",
-    "time_note": null,
-    "title": "Muslim Understanding?",
-    "topic": "Muslim Understanding",
-    "venue": "Khaldun Conference Room, ISTAC-IIUM"
-   }
-  ],
-  "hash": "0a21353087237f87",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/hisartravelsg/videos/umrah-manasik-1-november-2026-alhamdulillah-our-umrah-manasik-session-was-succes/1409956867970798": {
+ "https://facebook.com/groups/cyberjayacommunityinfo/posts/30008084652129432": {
   "events": [],
-  "hash": "b5682f542cc22d7a",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/iaimsinjai.official/posts/international-program-collaborationahmad-dahlan-islamic-university-of-sinjainove/1808109237990510": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "November 8-13 2026",
-    "end_date": "2026-11-13",
-    "end_time": null,
-    "event_type": "program collaboration",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Ahmad Dahlan Islamic University of Sinjai",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-08",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "International Program Collaboration Ahmad Dahlan Islamic University of Sinjai",
-    "topic": "International program collaboration between Malaysia and Thailand",
-    "venue": null
-   }
-  ],
-  "hash": "8330114a8182876d",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/iaimsinjai.official/posts/international-program-collaborationahmad-dahlan-islamic-university-of-sinjainove/1808256297975804": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "November 8-13 2026",
-    "end_date": "2026-11-13",
-    "end_time": null,
-    "event_type": "program collaboration",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Ahmad Dahlan Islamic University of Sinjai",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-08",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "International Program Collaboration Ahmad Dahlan Islamic University of Sinjai",
-    "topic": "International program collaboration between Malaysia and Thailand",
-    "venue": null
-   }
-  ],
-  "hash": "8330114a8182876d",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/insanqurani.ibs/videos/coming-soon-psb-dayahinsanqurani/1434955411949190": {
-  "events": [],
-  "hash": "8857e0c9706eae14",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/institutkefahamanislammalaysia/posts/-jom-sertai-konvensyen-institusi-amal-islam-2026-bagaimana-kita-boleh-memperkuku/1595251602631235": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kelana Jaya",
-    "confidence": "high",
-    "date_evidence": "Tarikh: 19 November 2026 (Khamis)",
-    "end_date": "2026-11-19",
-    "end_time": "17:00",
-    "event_type": "Conference",
-    "in_klang_valley": true,
-    "is_free": false,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "Malay",
-    "organizer": "Institut Kefahaman Islam Malaysia",
-    "price_text": "Early Bird RM100 sahaja! (100 peserta terawal) Pelajar RM70 sahaja!",
-    "registration_url": "https://program.ikim.gov.my/v2/frontend/course-info/91",
-    "speakers": [],
-    "start_date": "2026-11-19",
-    "start_time": "08:00",
-    "state": "Selangor",
-    "time_note": null,
-    "title": "JOM SERTAI KONVENSYEN INSTITUSI AMAL ISLAM 2026",
-    "topic": "Pengukuhan institusi amal Islam",
-    "venue": "Auditorium ANGKASA"
-   }
-  ],
-  "hash": "5128a4e459064fad",
-  "ts": "2026-11-22"
+  "hash": "10b9c71e89b2d7e7",
+  "ts": "2027-01-02"
  },
  "https://facebook.com/institutkefahamanislammalaysia/posts/in-a-world-of-constant-change-many-are-searching-for-meaning-balance-and-inner-p/1448489210640809": {
   "events": [],
   "hash": "2c8656cfd13a7044",
   "ts": "2026-12-18"
  },
- "https://facebook.com/institutkefahamanislammalaysia/videos/a-global-gathering-of-minds-a-shared-commitment-to-advancing-islamic-scholarship/1373396138076676": {
+ "https://facebook.com/kembarakhalifahofficial/posts/-pakej-umrah-sambut-ramadan-2027-_menyambut-ramadan-di-tanah-suci-menggapai-kebe/1150512544394201": {
   "events": [
    {
     "address": null,
-    "city": "Putrajaya",
-    "confidence": "high",
-    "date_evidence": "30 November to 3 December 2026",
-    "end_date": "2026-12-03",
+    "city": null,
+    "confidence": "medium",
+    "date_evidence": "🗓️ 28 Januari – 12 Februari 2027",
+    "end_date": "2027-02-12",
     "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
+    "event_type": "Umrah pilgrimage",
+    "in_klang_valley": false,
     "is_free": null,
     "is_islamic": true,
     "is_online": false,
-    "language": null,
-    "organizer": "Institut Kefahaman Islam Malaysia",
+    "language": "Malay",
+    "organizer": "Kembara Khalifah Travel Sdn Bhd",
     "price_text": null,
-    "registration_url": null,
+    "registration_url": "https://www.wasap.my/601111226605/Office",
     "speakers": [],
-    "start_date": "2026-11-30",
+    "start_date": "2027-01-28",
     "start_time": null,
     "state": null,
     "time_note": null,
-    "title": "A Global Gathering of Minds: A Shared Commitment to Advancing Islamic Scholarship",
-    "topic": "Advancing Islamic scholarship",
-    "venue": "Putrajaya Marriott Hotel"
+    "title": "PAKEJ UMRAH SAMBUT RAMADAN 2027",
+    "topic": "Umrah pilgrimage and Ramadan preparation",
+    "venue": null
    }
   ],
-  "hash": "c40a45e491789dba",
-  "ts": "2026-11-27"
+  "hash": "6f2f16d6fcc2fcdf",
+  "ts": "2027-01-02"
  },
  "https://facebook.com/maiselangor/posts/bulan-dakwah-fidyah-mais-20262027-sudahkah-anda-melunaskan-fidyah-yang-tertungga/1560789852632875": {
   "events": [],
   "hash": "1682e4d2999f9b08",
   "ts": "2026-12-11"
  },
- "https://facebook.com/masjidmubarakah/videos/846909971614826": {
-  "events": [],
-  "hash": "4ac145bc36e2bc72",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/mediuofficialEN/posts/call-for-participation-the-6th-international-conference-on-contemporary-islamic-/1518876590255773": {
-  "events": [
-   {
-    "address": "Jalan Tengku Ampuan Zabedah A 9/A, Section 9, 40100 Shah Alam",
-    "city": "Shah Alam",
-    "confidence": "medium",
-    "date_evidence": "Dates: 25–26 November 2026",
-    "end_date": "2026-11-26",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": true,
-    "language": "English",
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-25",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "The 6th International Conference on Contemporary Islamic Studies",
-    "topic": "Contemporary Islamic Studies",
-    "venue": "Plaza Masalam"
-   }
-  ],
-  "hash": "1ce46cce28c766be",
-  "ts": "2026-11-22"
- },
- "https://facebook.com/ppsuingusdur/videos/-icis-2026-9th-international-conference-on-islamic-studiestheme-islam-and-artifi/1636762391403400": {
-  "events": [],
-  "hash": "1c5d6ed19c301262",
-  "ts": "2026-11-27"
- },
- "https://facebook.com/sallimmattar/posts/-seminar-ilmu-2027-an-opportunity-to-enrich-your-knowledge-strengthen-your-under/1623970959765016": {
-  "events": [],
-  "hash": "544e0957ef637f2a",
-  "ts": "2026-12-18"
- },
- "https://facebook.com/yadimmalaysia/posts/majlis-dirayah-hadis-sahih-al-bukhari-siri-1-2026-saheeh-al-bukhari-comprehensio/1504537778384131": {
+ "https://facebook.com/md.zaini.zainal.2025/posts/mulakan-tahun-baharu-2027-dengan-majlis-ilmu-jom-sama-sama-menyuburkan-hati-deng/3111970835809475": {
   "events": [
    {
     "address": null,
-    "city": "Putrajaya",
-    "confidence": "medium",
-    "date_evidence": "tonight, November 10th",
-    "end_date": null,
+    "city": "Temerloh",
+    "confidence": "high",
+    "date_evidence": "Jumaat, 1 Januari 2027",
+    "end_date": "2027-01-01",
     "end_time": null,
-    "event_type": "ceramah",
-    "in_klang_valley": true,
+    "event_type": "lecture",
+    "in_klang_valley": false,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "Malay",
+    "organizer": "MD Zaini Zainal",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [
+     "Dr Sofiah Mohamed"
+    ],
+    "start_date": "2027-01-01",
+    "start_time": "09:00",
+    "state": "Pahang",
+    "time_note": null,
+    "title": "Kuliah Tadabbur Al-Quran",
+    "topic": "Tadabbur Al-Quran",
+    "venue": "Masjid Taman Temerloh Jaya"
+   }
+  ],
+  "hash": "75d0cb93fb74331e",
+  "ts": "2027-01-02"
+ },
+ "https://facebook.com/sallimmattar/posts/-seminar-ilmu-2027-an-opportunity-to-enrich-your-knowledge-strengthen-your-under/1623970959765016": {
+  "events": [
+   {
+    "address": null,
+    "city": null,
+    "confidence": "high",
+    "date_evidence": "📅 23 January 2027 (Saturday)",
+    "end_date": "2027-01-23",
+    "end_time": "13:00",
+    "event_type": "seminar",
+    "in_klang_valley": false,
     "is_free": null,
     "is_islamic": true,
     "is_online": false,
     "language": null,
-    "organizer": "YADIM Malaysia",
+    "organizer": "Masjid Sallim Mattar",
     "price_text": null,
     "registration_url": null,
-    "speakers": [],
-    "start_date": "2027-11-10",
-    "start_time": null,
+    "speakers": [
+     "Ustazah Noraini Abd Wahab",
+     "Ustazah Bushra Habibullah",
+     "Ustaz Khairi Nazron"
+    ],
+    "start_date": "2027-01-23",
+    "start_time": "09:00",
     "state": null,
-    "time_note": "right after Maghrib prayer",
-    "title": "Majlis Dirayah Hadis Sahih Al-Bukhari — Siri 1",
-    "topic": "Hadis Sahih Al-Bukhari",
-    "venue": "Masjid Putra"
+    "time_note": null,
+    "title": "SEMINAR ILMU 2027",
+    "topic": "Islamic knowledge seminar",
+    "venue": "Sultan Mosque Auditorium"
    }
   ],
-  "hash": "5667755635a67b12",
-  "ts": "2026-11-27"
+  "hash": "c2df1ac5b3141ea7",
+  "ts": "2027-01-02"
  },
  "https://fai.unimma.ac.id/jadwal-seminar-proposal-skripsi-periode-januari-2026": {
   "events": [],
@@ -1392,15 +722,15 @@
   "hash": "967ad915c16f1f4e",
   "ts": "2026-12-11"
  },
+ "https://gitlab-test.alpinelinux.org/calendar/en/calendar-2027-islamic": {
+  "events": [],
+  "hash": "688b54bd8c25f0f0",
+  "ts": "2027-01-02"
+ },
  "https://globalbankingmarkets.com/global-islamic-finance-summit-2026": {
   "events": [],
   "hash": "94b293fb3a0fbb05",
   "ts": "2026-12-04"
- },
- "https://iainpare.ac.id/blog/berita-1/zulfiqar-busrah-presentasikan-model-matematika-pelestarian-hutan-adat-kajang-di-aicis-2026-6949": {
-  "events": [],
-  "hash": "95cb838d9ee872ac",
-  "ts": "2026-11-27"
  },
  "https://icesco.org/en/2026/11/28/icesco-director-general-receives-credentials-of-kazakhstans-permanent-delegate-to-the-organization": {
   "events": [],
@@ -1427,41 +757,41 @@
   "hash": "7ea1321f759fa8a9",
   "ts": "2026-12-26"
  },
- "https://ikim.gov.my/en/19-november-2026-khamis-konvensyen-institusi-amal-islam-2026-peringkat-kebangsaan": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "19 November 2026",
-    "end_date": "2026-11-19",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Institute of Islamic Understanding Malaysia",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-19",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Konvensyen Institusi Amal Islam 2026 Peringkat Kebangsaan",
-    "topic": "Islamic charitable institutions at national level",
-    "venue": null
-   }
-  ],
-  "hash": "3d708ac50a814080",
-  "ts": "2026-11-27"
- },
  "https://inceif.edu.my/global-islamic-economist-programme-2026-nurtures-the-next-generation-of-islamic-economics-and-policy-leaders": {
   "events": [],
   "hash": "f7302efcd329ca8c",
   "ts": "2026-12-18"
+ },
+ "https://instagram.com/inceif_university": {
+  "events": [
+   {
+    "address": null,
+    "city": "Kuala Lumpur",
+    "confidence": "high",
+    "date_evidence": "Date: 26–27 January 2027",
+    "end_date": "2027-01-27",
+    "end_time": null,
+    "event_type": "conference",
+    "in_klang_valley": true,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "English",
+    "organizer": "INCEIF University",
+    "price_text": null,
+    "registration_url": "https://governanceconf.mercy.org.my/participant/authentication/register",
+    "speakers": [],
+    "start_date": "2027-01-26",
+    "start_time": null,
+    "state": "Selangor",
+    "time_note": null,
+    "title": "GAC2027",
+    "topic": "Islamic social finance, governance, transparency, accountability",
+    "venue": "Asia School of Business (ASB)"
+   }
+  ],
+  "hash": "914652fe96ef741a",
+  "ts": "2027-01-02"
  },
  "https://instagram.com/inceif_university?hl=en": {
   "events": [
@@ -1494,39 +824,6 @@
   "hash": "d00ef218205eb01c",
   "ts": "2026-12-26"
  },
- "https://instagram.com/p/DRyYmSJj61d": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "14 - 15 November 2026",
-    "end_date": "2026-11-15",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Dr. Muhammad Salah"
-    ],
-    "start_date": "2026-11-14",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "The Straight Path Convention 2026: INFLUENCE! Quran and Sunnah",
-    "topic": "Quran and Sunnah",
-    "venue": null
-   }
-  ],
-  "hash": "5b4c8b5cee87c8b9",
-  "ts": "2026-11-22"
- },
  "https://instagram.com/p/DS7IrLdD6qM": {
   "events": [],
   "hash": "d569caccd4f58032",
@@ -1536,70 +833,6 @@
   "events": [],
   "hash": "79f3656545d6167f",
   "ts": "2026-12-26"
- },
- "https://instagram.com/p/DUKJ9yLkWcK": {
-  "events": [
-   {
-    "address": null,
-    "city": "Bangi",
-    "confidence": "high",
-    "date_evidence": "Saturday, 20 December 2026",
-    "end_date": "2026-12-20",
-    "end_time": "16:00",
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-20",
-    "start_time": "10:00",
-    "state": "Selangor",
-    "time_note": null,
-    "title": "PERLIS INTERNATIONAL SUNNAH CONVENTION 2026",
-    "topic": "Sunna",
-    "venue": "Bangi Convention Center"
-   }
-  ],
-  "hash": "edad69b1396029ba",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/p/DVTcOefEul_?hl=en": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "19th – 30th December 2026",
-    "end_date": "2026-12-30",
-    "end_time": null,
-    "event_type": "seminar",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Saadah Education Group (SEG)",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Prof. Dr. Sheikh Omar Kalash"
-    ],
-    "start_date": "2026-12-19",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Malaysia-Japan Islam & Diversity Seminar 2026",
-    "topic": "Islam and diversity between Malaysia and Japan",
-    "venue": null
-   }
-  ],
-  "hash": "9a347e3a613bb123",
-  "ts": "2026-11-27"
  },
  "https://instagram.com/p/DWvsGaFEuve": {
   "events": [],
@@ -1642,68 +875,6 @@
   "hash": "2b6a75be15fb8c9f",
   "ts": "2026-12-04"
  },
- "https://instagram.com/p/DZ6096gNW_J": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "Saturday 5th December 2026",
-    "end_date": "2026-12-05",
-    "end_time": "22:00",
-    "event_type": "conference",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "affin islamic",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-05",
-    "start_time": "16:00",
-    "state": null,
-    "time_note": null,
-    "title": "The Islamic Da'wah Conference",
-    "topic": "Tilawah, Lectures, Nasheed, Q&A, Panel",
-    "venue": null
-   }
-  ],
-  "hash": "6760ed9e8fd1eac2",
-  "ts": "2026-11-27"
- },
- "https://instagram.com/p/DZoUFlFiRo5": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "30 November – 3 December 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "workshop",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Islamic Leadership Workshop",
-    "topic": "Islamic leadership",
-    "venue": null
-   }
-  ],
-  "hash": "43d7d81bec42e9e4",
-  "ts": "2026-11-27"
- },
  "https://instagram.com/p/Da__IvlHzTY": {
   "events": [
    {
@@ -1734,37 +905,6 @@
   ],
   "hash": "8b8bd906fcad7e96",
   "ts": "2026-12-04"
- },
- "https://instagram.com/p/Dcxcvdgv-hs?hl=en": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "25–26 November 2026",
-    "end_date": "2026-11-26",
-    "end_time": null,
-    "event_type": "forum",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-25",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "21st International Shariah Scholars Forum in Islamic Finance (ISSF 2026)",
-    "topic": "Shariah scholars forum in Islamic finance",
-    "venue": "Imperial Lexis Kuala Lumpur"
-   }
-  ],
-  "hash": "0e9951fdc8c3416f",
-  "ts": "2026-11-22"
  },
  "https://instagram.com/p/DcztmArTzkb": {
   "events": [
@@ -1797,74 +937,10 @@
   "hash": "af1ff1b7d2413d33",
   "ts": "2026-12-04"
  },
- "https://instagram.com/p/Df-__VmBy64": {
-  "events": [
-   {
-    "address": null,
-    "city": "Jakarta",
-    "confidence": "medium",
-    "date_evidence": "Wednesday, November 25, 2026",
-    "end_date": "2026-11-25",
-    "end_time": null,
-    "event_type": "lecture",
-    "in_klang_valley": false,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Dr. Andreas Görke"
-    ],
-    "start_date": "2026-11-25",
-    "start_time": "19:30",
-    "state": null,
-    "time_note": null,
-    "title": "Lecturer in Quranic Exegesis",
-    "topic": "Quranic Exegesis",
-    "venue": null
-   }
-  ],
-  "hash": "793daaaafece1236",
-  "ts": "2026-11-22"
- },
  "https://instagram.com/p/Df2L6XWiOdv": {
   "events": [],
   "hash": "120627b09262e67c",
   "ts": "2026-12-11"
- },
- "https://instagram.com/p/Df3oSf3zhy5": {
-  "events": [
-   {
-    "address": null,
-    "city": "Putrajaya",
-    "confidence": "medium",
-    "date_evidence": "30 November – 3 December 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": "Putrajaya",
-    "time_note": null,
-    "title": "International Conference on Islamic Scholarship",
-    "topic": "Islamic scholarship",
-    "venue": "Putrajaya Marriott Hotel"
-   }
-  ],
-  "hash": "cc30d316a06e0cad",
-  "ts": "2026-11-22"
  },
  "https://instagram.com/p/Df4ADtiPk5Z": {
   "events": [
@@ -1897,77 +973,10 @@
   "hash": "f22ce38471aa93b6",
   "ts": "2026-12-04"
  },
- "https://instagram.com/p/DfPTvMhKLV7": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "Saturday, 21 November 2026",
-    "end_date": "2026-11-21",
-    "end_time": "13:00",
-    "event_type": "talk",
-    "in_klang_valley": null,
-    "is_free": true,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": "FREE",
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-21",
-    "start_time": "10:30",
-    "state": null,
-    "time_note": null,
-    "title": "FREE PARENTING TALK⚠️⚠️⚠️ Does your child know why ...",
-    "topic": "Guidance for Muslim parents on raising children",
-    "venue": null
-   }
-  ],
-  "hash": "c7a9588f6ab790e3",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/p/DflW7grnPc7": {
-  "events": [],
-  "hash": "3d643cde65974728",
-  "ts": "2026-11-27"
- },
  "https://instagram.com/p/DfpRD3ITJDG?hl=en": {
   "events": [],
   "hash": "82b56ea780f4de0f",
   "ts": "2026-12-18"
- },
- "https://instagram.com/p/DgBky7cj6-Q": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "25–26 November 2026",
-    "end_date": "2026-11-26",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "English",
-    "organizer": "ISSF",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-25",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "21st International Shariah Scholars Forum in Islamic Finance (ISSF 2026)",
-    "topic": "Islamic finance and shariah scholarship",
-    "venue": "Imperial Lexis Kuala"
-   }
-  ],
-  "hash": "cf468482868f56f6",
-  "ts": "2026-11-22"
  },
  "https://instagram.com/p/DgWGLtoyrvG": {
   "events": [],
@@ -1978,6 +987,11 @@
   "events": [],
   "hash": "1c7e14976313c39a",
   "ts": "2026-12-11"
+ },
+ "https://instagram.com/p/Dgo6uDFkbij": {
+  "events": [],
+  "hash": "19103fbf49e100af",
+  "ts": "2027-01-02"
  },
  "https://instagram.com/p/DgpV8l5Hxzv": {
   "events": [],
@@ -2017,383 +1031,120 @@
   "hash": "9efeb55e1e610e48",
   "ts": "2026-12-26"
  },
- "https://instagram.com/reel/DSR_uhQDFYb": {
+ "https://instagram.com/p/DhPupepEoXv": {
   "events": [
    {
     "address": null,
     "city": null,
-    "confidence": "low",
-    "date_evidence": "November 04, 2026",
-    "end_date": "2026-11-04",
+    "confidence": "high",
+    "date_evidence": "📅 9–10 Januari 2027",
+    "end_date": "2027-01-10",
     "end_time": null,
-    "event_type": "seminar",
+    "event_type": "Workshop",
     "in_klang_valley": null,
-    "is_free": null,
+    "is_free": false,
     "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Muslim Majlis of Sabaragamuwa",
-    "price_text": null,
-    "registration_url": null,
+    "is_online": true,
+    "language": "Malay",
+    "organizer": "MASJID MAKAN MAKAN",
+    "price_text": "HTM Rp 49.000,-",
+    "registration_url": "https://lynk.id/masjidmakanmakan",
     "speakers": [],
-    "start_date": "2026-11-04",
-    "start_time": null,
+    "start_date": "2027-01-09",
+    "start_time": "19:30",
     "state": null,
     "time_note": null,
-    "title": "O/L Seminar Series 2026",
-    "topic": null,
-    "venue": null
+    "title": "Kelas Persiapan Ramadhan",
+    "topic": "Persiapan Ramadhan untuk pengurus masjid, DKM, komunitas, yayasan dan penggerak dakwah",
+    "venue": "Zoom Meeting"
    }
   ],
-  "hash": "4628ed9e04af4e63",
-  "ts": "2026-11-22"
+  "hash": "632a71922cd3d4e1",
+  "ts": "2027-01-02"
+ },
+ "https://instagram.com/p/DhYCVU9PZDB": {
+  "events": [
+   {
+    "address": null,
+    "city": "Petaling Jaya",
+    "confidence": "medium",
+    "date_evidence": "📅 6 Januari 2027 (Rabu malam Khamis)",
+    "end_date": "2027-01-06",
+    "end_time": null,
+    "event_type": "ceramah",
+    "in_klang_valley": true,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": "Malay",
+    "organizer": "Masjid Bandar Utama Damansara",
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [
+     "Ustaz Syed Abdul Kadir Al-Joofre"
+    ],
+    "start_date": "2027-01-06",
+    "start_time": null,
+    "state": "Selangor",
+    "time_note": "Selepas solat Maghrib",
+    "title": "CERAMAH ISRAK & MIKRAJ 2027",
+    "topic": "Israk dan Mikraj serta pensyariatan solat lima waktu",
+    "venue": "Masjid Bandar Utama Damansara"
+   }
+  ],
+  "hash": "85092f2c324bd5d0",
+  "ts": "2027-01-02"
  },
  "https://instagram.com/reel/DTkNX09k5V7?hl=en": {
   "events": [],
   "hash": "a84662b42a9412e5",
   "ts": "2026-12-04"
  },
- "https://instagram.com/reel/DV4zoFYD0Ry": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "November 15, 2026",
-    "end_date": "2026-11-15",
-    "end_time": null,
-    "event_type": "iftar",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Islamic Information Centre SA",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-15",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "IFTAR & SOLATULLAIL 2026 for All Private Secondary Students",
-    "topic": "Iftar and night prayer for private secondary students",
-    "venue": null
-   }
-  ],
-  "hash": "e4e1047653693580",
-  "ts": "2026-11-27"
- },
- "https://instagram.com/reel/DV6KC_SEYMC?hl=am-et": {
-  "events": [
-   {
-    "address": null,
-    "city": "Putrajaya",
-    "confidence": "medium",
-    "date_evidence": "30 November – 3 December 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "World Muslim Summit",
-    "topic": "Islamic conference gathering delegates",
-    "venue": "Putrajaya Marriott Hotel"
-   }
-  ],
-  "hash": "4f65abd275e680bc",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/DW6F1pWkXBq": {
-  "events": [],
-  "hash": "f724a4ebb8330a76",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/DXmUOcukzN9": {
-  "events": [
-   {
-    "address": null,
-    "city": "Putrajaya",
-    "confidence": "medium",
-    "date_evidence": "30 November – 3 December 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": "Putrajaya",
-    "time_note": null,
-    "title": "Islamic Jurisprudence Conference",
-    "topic": "Islamic jurisprudence",
-    "venue": "Putrajaya Marriott Hotel"
-   }
-  ],
-  "hash": "eba6607f710595f4",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/DYjteUbpLRc": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "1–2 December 2026",
-    "end_date": "2026-12-02",
-    "end_time": null,
-    "event_type": "workshop",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-01",
-    "start_time": "08:30",
-    "state": null,
-    "time_note": null,
-    "title": "Solah workshop – Day 2",
-    "topic": "Solah workshop",
-    "venue": "Masjid Aleem Siddique"
-   }
-  ],
-  "hash": "eb81c45ba1fc52a3",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/Da91RGNsQXo": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "medium",
-    "date_evidence": "14-15 November 2026",
-    "end_date": "2026-11-15",
-    "end_time": null,
-    "event_type": "talk",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "English",
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Omar Suleiman"
-    ],
-    "start_date": "2026-11-14",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "A Life Worth Meeting Allah with Omar Suleiman at Merdeka Hall",
-    "topic": "Islamic spirituality and relationship with Allah",
-    "venue": "Merdeka Hall"
-   }
-  ],
-  "hash": "bfe5ad4dd5f4528a",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/DaMi4M_xJAl": {
-  "events": [],
-  "hash": "f2bfbf3f9ee730be",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/Dafk_6-uj3_": {
-  "events": [],
-  "hash": "4eb32917b6cfc6ba",
-  "ts": "2026-11-27"
- },
- "https://instagram.com/reel/DbDrMXwTlhA": {
-  "events": [
-   {
-    "address": null,
-    "city": "Putrajaya",
-    "confidence": "medium",
-    "date_evidence": "30 November - 3 Disember 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "8th World Conference on Islamic Thought",
-    "topic": "Islamic thought and global dialogue",
-    "venue": "Hotel Marriott Putrajaya"
-   }
-  ],
-  "hash": "ce0d0979929e5b35",
-  "ts": "2026-11-27"
- },
- "https://instagram.com/reel/Dc0D1-qE24B": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "high",
-    "date_evidence": "Date: 10–11 November 2026",
-    "end_date": "2026-11-11",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-10",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "International Conference on Sharia and Law 2026",
-    "topic": "Sharia and Law",
-    "venue": "Senate Hall, International Islamic University Malaysia (IIUM), Gombak Campus"
-   }
-  ],
-  "hash": "bed00609fbf62c7e",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/Dfjtd7KO995": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "November 10, 2026",
-    "end_date": "2026-11-10",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "IIUM",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-10",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "7th International Conference on Islamic Jurisprudence (ICIJ 2026)",
-    "topic": "Islamic Jurisprudence",
-    "venue": null
-   }
-  ],
-  "hash": "e3f59ca2049ecd1f",
-  "ts": "2026-11-22"
- },
  "https://instagram.com/reel/DfqYX4RvPIy": {
   "events": [],
   "hash": "8f58bec9a0cc2169",
   "ts": "2026-12-18"
  },
- "https://instagram.com/reel/DgBdPmjOKke": {
+ "https://instagram.com/reel/DhHL6h_SZm_": {
   "events": [
    {
     "address": null,
-    "city": null,
+    "city": "Jakarta",
     "confidence": "medium",
-    "date_evidence": "Date: 9-10 December 2026",
-    "end_date": "2026-12-10",
+    "date_evidence": "🗓 Pelaksanaan: 7 Januari 2027",
+    "end_date": "2027-01-07",
     "end_time": null,
-    "event_type": "camp",
-    "in_klang_valley": null,
+    "event_type": "seminar",
+    "in_klang_valley": false,
     "is_free": null,
     "is_islamic": true,
     "is_online": false,
     "language": null,
-    "organizer": null,
+    "organizer": "Islamic Cultural Center (ICC)",
     "price_text": null,
-    "registration_url": null,
+    "registration_url": "https://bit.ly/CallforPappersNahjalBalaghah2026",
     "speakers": [],
-    "start_date": "2026-12-09",
+    "start_date": "2027-01-07",
     "start_time": null,
     "state": null,
     "time_note": null,
-    "title": "Daurah Anak Soleh 2026",
-    "topic": "Islamic and character-building camp for children aged 6–15",
-    "venue": "Masjid Al-Husna"
+    "title": "SEMINAR INTERNASIONAL KEDUA NAHJ AL-BALAGHAH 2027",
+    "topic": "Nahj al-Balaghah and Life Style – Guiding Humanity towards a Better Life through Wisdom, Justice, Literature and Ethics",
+    "venue": "ICC Jakarta"
    }
   ],
-  "hash": "7eaa985ade5c7234",
-  "ts": "2026-11-22"
- },
- "https://instagram.com/reel/DgKEPhOtjGd": {
-  "events": [],
-  "hash": "1a7924c3a712ed7e",
-  "ts": "2026-11-27"
+  "hash": "8b4a329a480740ac",
+  "ts": "2027-01-02"
  },
  "https://internationalconferencealerts.com/event-ichspt-kuala-lumpur-my-202701-101646832": {
   "events": [],
   "hash": "1aad61e42b040305",
   "ts": "2026-12-04"
  },
- "https://internationalconferencealerts.com/event-icitpit-kuala-lumpur-my-202611-101043651": {
-  "events": [
-   {
-    "address": null,
-    "city": "Kuala Lumpur",
-    "confidence": "low",
-    "date_evidence": "Wed, Nov 18, 2026- Thu, Nov 19",
-    "end_date": "2026-11-19",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-18",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "International Conference on Islamic Thought, Philosophy, and Intellectual Traditions",
-    "topic": "Islamic Thought, Philosophy, and Intellectual Traditions",
-    "venue": null
-   }
-  ],
-  "hash": "108f676e72fe1dfe",
-  "ts": "2026-11-22"
+ "https://internationalconferencealerts.com/event-icibfc-abu-dhabi-ae-202702-101707132": {
+  "events": [],
+  "hash": "7cc48c9fb86b5ab9",
+  "ts": "2027-01-02"
  },
  "https://iser.org.in/conf/call.php?id=101039776": {
   "events": [
@@ -2431,79 +1182,20 @@
   "hash": "3e263ffb118ab154",
   "ts": "2026-12-18"
  },
+ "https://islamiccalendar.co.in/islamic-calendar-2027": {
+  "events": [],
+  "hash": "d44254106b9ba299",
+  "ts": "2027-01-02"
+ },
  "https://islamicea.com/world-islamic-economy-week-2026-concludes-in-kuala-lumpur-now-the-real-work-begins": {
   "events": [],
   "hash": "9a51431114123c73",
   "ts": "2026-12-18"
  },
- "https://islamicft.com/ift-events": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "medium",
-    "date_evidence": "29–30 November 2026",
-    "end_date": "2026-11-30",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-29",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "9th International Conference on Islamic Finance and Economy (ICIFE 2026)",
-    "topic": "Islamic finance and economy",
-    "venue": null
-   }
-  ],
-  "hash": "80f7d0f6d21f1029",
-  "ts": "2026-11-27"
- },
  "https://islamiclaw.blog/events/month/2026-01?shortcode=tribe-widget-events-month-6": {
   "events": [],
   "hash": "06a5ba7c1c0afdaf",
   "ts": "2026-12-18"
- },
- "https://islamicstudies.harvard.edu/seminar": {
-  "events": [
-   {
-    "address": null,
-    "city": "Cambridge",
-    "confidence": "medium",
-    "date_evidence": "Thursday, November 19, 2026",
-    "end_date": "2026-11-19",
-    "end_time": "13:30",
-    "event_type": "Book Talk",
-    "in_klang_valley": false,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Han Hsien Liew"
-    ],
-    "start_date": "2026-11-19",
-    "start_time": "12:00",
-    "state": "MA",
-    "time_note": null,
-    "title": "A Book Talk on Preaching Pious Rulership in Medieval Islam: Ibn al-Jawzi's Political Thought",
-    "topic": "Preaching Pious Rulership in Medieval Islam",
-    "venue": "HMANE 201"
-   }
-  ],
-  "hash": "374cd7ad2e10bb85",
-  "ts": "2026-11-27"
  },
  "https://itc.gov.my/mosque-open-day-mod": {
   "events": [],
@@ -2546,36 +1238,61 @@
   "hash": "5611c10c9a6f17c1",
   "ts": "2026-12-18"
  },
- "https://kasi.asia/events": {
+ "https://karimia.com/news/important-islamic-dates-2027": {
   "events": [
    {
-    "address": "Jl. Jenderal Sudirman No.Kav 18 - 20, RT.10/RW.11, Karet Tengsin, Kecamatan Tanah Abang, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10220",
-    "city": "Jakarta",
+    "address": null,
+    "city": null,
     "confidence": "medium",
-    "date_evidence": "15 Dec 2026",
-    "end_date": "2026-12-15",
+    "date_evidence": "4 January 2027 (evening)",
+    "end_date": "2027-01-04",
     "end_time": null,
-    "event_type": "forum",
-    "in_klang_valley": false,
+    "event_type": "observance",
+    "in_klang_valley": null,
     "is_free": null,
     "is_islamic": true,
-    "is_online": false,
+    "is_online": null,
     "language": null,
     "organizer": null,
     "price_text": null,
     "registration_url": null,
     "speakers": [],
-    "start_date": "2026-12-15",
+    "start_date": "2027-01-04",
     "start_time": null,
-    "state": "DKI Jakarta",
-    "time_note": null,
-    "title": "Global Muslim Business Forum 2026",
-    "topic": "Muslim business networking and development",
-    "venue": "Le Meridien Hotel Jakarta"
+    "state": null,
+    "time_note": "evening",
+    "title": "Isra wal Miraj",
+    "topic": "Islamic observance",
+    "venue": null
+   },
+   {
+    "address": null,
+    "city": null,
+    "confidence": "medium",
+    "date_evidence": "22 January 2027 (evening)",
+    "end_date": "2027-01-22",
+    "end_time": null,
+    "event_type": "observance",
+    "in_klang_valley": null,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": null,
+    "language": null,
+    "organizer": null,
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [],
+    "start_date": "2027-01-22",
+    "start_time": null,
+    "state": null,
+    "time_note": "evening",
+    "title": "Nisf Sha’ban",
+    "topic": "Islamic observance",
+    "venue": null
    }
   ],
-  "hash": "454b64c4c2c98b05",
-  "ts": "2026-11-27"
+  "hash": "11c15ccc82e9ac98",
+  "ts": "2027-01-02"
  },
  "https://kasturihijau.com/blog/kem-cuti-sekolah-disember-2026": {
   "events": [
@@ -2633,20 +1350,20 @@
   "hash": "a1f07565af042661",
   "ts": "2026-12-26"
  },
- "https://kmeducationhub.de/international-conference-on-information-retrieval-and-knowledge-management-camp": {
-  "events": [],
-  "hash": "16fbd65eca872ad2",
-  "ts": "2026-11-22"
- },
  "https://kosmo.com.my/2026/07/27/dakwah-berhemah-tangani-islamofobia-anwar": {
   "events": [],
   "hash": "f8cb831f8b54cbe6",
   "ts": "2026-12-11"
  },
- "https://kulliyyah.iium.edu.my/aikol/category/news/page/2": {
+ "https://kpkt.gov.my/index.php/pages/view/149": {
   "events": [],
-  "hash": "3e4fa44416422d67",
-  "ts": "2026-11-27"
+  "hash": "79ece9fb5fcc4c6e",
+  "ts": "2027-01-02"
+ },
+ "https://lead.hukumonline.com/events/online-class-pendidikan-khusus-profesi-advokat-pkpa-periode-januari-februari-2027-6b126cf0da5ec7fe8c92a113": {
+  "events": [],
+  "hash": "029a515531ea4292",
+  "ts": "2027-01-02"
  },
  "https://linkedin.com/posts/mohammed-ghaly-42b78b99_islamicbioethics-reproductiveethics-bioethics-activity-7525483167571697665-7mcs": {
   "events": [
@@ -2679,10 +1396,20 @@
   "hash": "fd1b6744714ad55e",
   "ts": "2026-12-11"
  },
+ "https://malaymail.com/news/malaysia/2026/12/31/putrajaya-earmarks-record-rm31b-for-islamic-affairs-in-2027-up-from-rm26b-minister-says/249082": {
+  "events": [],
+  "hash": "ff0d83c2bba8779a",
+  "ts": "2027-01-02"
+ },
  "https://malaysiapublicholiday.my/ms/blog/isra-mikraj-2027-malaysia-6-january-wednesday-which-states-leave-plan": {
   "events": [],
   "hash": "22943ac5caf56184",
   "ts": "2026-12-18"
+ },
+ "https://malaysiapublicholiday.my/ms/blog/malaysia-public-holidays-january-march-2027-complete-guide": {
+  "events": [],
+  "hash": "115b95c0488a5cf3",
+  "ts": "2027-01-02"
  },
  "https://masjidrayaaljabbar.com/category/ceramah": {
   "events": [],
@@ -2704,20 +1431,10 @@
   "hash": "4d8fa6e88705ebbc",
   "ts": "2026-12-11"
  },
- "https://meforum.org/mef-observer/australia-should-follow-its-allies-on-the-muslim-brotherhood-carefully": {
-  "events": [],
-  "hash": "3657cd7d39f72a1b",
-  "ts": "2026-11-27"
- },
  "https://men.industry.co.id/read/9912/indonesia-school-holidays-december-2026-dates-and-travel-peak": {
   "events": [],
   "hash": "42d55c73997ec4dc",
   "ts": "2026-12-18"
- },
- "https://mmis.s3.ap-southeast-1.amazonaws.com/pd/63590/2026708%20MIA%202027%20Budget%20Seminar.pdf": {
-  "events": [],
-  "hash": "be402bff823e6713",
-  "ts": "2026-11-22"
  },
  "https://muckrack.com/media-outlet/gayatravel": {
   "events": [
@@ -2813,20 +1530,25 @@
   "hash": "fb9bc0dbd788e32b",
   "ts": "2026-12-04"
  },
- "https://news.iium.edu.my/page/266?wordfence_logHuman=1&hid=DD3B2E6B92F2A9CC8052C192ACF4E879": {
-  "events": [],
-  "hash": "68d39f6b63f6ad3b",
-  "ts": "2026-11-27"
- },
  "https://news.usm.my/index.php/archived/selamat-pagi-usm/12304-selamat-pagi-usm-29-disember-2025-4-januari-2026": {
   "events": [],
   "hash": "df647a8848391181",
   "ts": "2026-12-04"
  },
- "https://newsroom.iium.edu.my/index.php/2026/11/12/iium-hosts-the-7th-international-conference-on-islamic-jurisprudence": {
+ "https://pa.gov.sg/discover-programmes/community-spirit/ramadan-and-hari-raya": {
   "events": [],
-  "hash": "638ca06245e4c729",
-  "ts": "2026-11-22"
+  "hash": "ed96f0c24537dbd8",
+  "ts": "2027-01-02"
+ },
+ "https://pekhabar.com/ecrl-malaysia-2026": {
+  "events": [],
+  "hash": "9366c1f85f2048b4",
+  "ts": "2027-01-02"
+ },
+ "https://prayerztime.com/hijri-calendar/shaban-1448": {
+  "events": [],
+  "hash": "0bbaaefc554e0549",
+  "ts": "2027-01-02"
  },
  "https://qalam.institute/seminars": {
   "events": [],
@@ -2866,101 +1588,8 @@
  },
  "https://says.com/my/seismik/warnaraya-x-klcc-raya-runway-2027-bakal-himpunkan-pereka-fesyen-serantau-di-klcc": {
   "events": [],
-  "hash": "707b38a7e5f935a6",
-  "ts": "2026-12-18"
- },
- "https://selangor.gov.my/index.php/announcements/view/112": {
-  "events": [
-   {
-    "address": null,
-    "city": "Shah Alam",
-    "confidence": "high",
-    "date_evidence": "Tarikh: 10 - 12 November 2026",
-    "end_date": "2026-11-12",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "Malay",
-    "organizer": "Majlis Agama Islam Selangor",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-10",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "Konvensyen Baitulmal Nusantara 2026",
-    "topic": "Memperkasa Amanah, Membangun Kekayaan, Memakmur Ummah",
-    "venue": "Hotel Concorde Shah Alam"
-   }
-  ],
-  "hash": "dbea5df70de47ebd",
-  "ts": "2026-11-22"
- },
- "https://selangor.gov.my/index.php/announcements/view/112?view_type=pop_out": {
-  "events": [
-   {
-    "address": null,
-    "city": "Shah Alam",
-    "confidence": "high",
-    "date_evidence": "Tarikh: 10 - 12 November 2026",
-    "end_date": "2026-11-12",
-    "end_time": null,
-    "event_type": "Convention",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": "Majlis Agama Islam Selangor",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-10",
-    "start_time": null,
-    "state": "Selangor",
-    "time_note": null,
-    "title": "Konvensyen Baitulmal Nusantara 2026",
-    "topic": "Memperkasa Amanah, Membangun Kekayaan, Memakmur Ummah",
-    "venue": "Hotel Concorde Shah Alam"
-   }
-  ],
-  "hash": "eb6860674981cb19",
-  "ts": "2026-11-22"
- },
- "https://selangorbar.org/calendarevents.php": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "09th December 2026",
-    "end_date": "2026-12-09",
-    "end_time": null,
-    "event_type": "Talk",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": "Selangor Bar",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-12-09",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "Islam",
-    "topic": "Islamic legal professional responsibilities",
-    "venue": null
-   }
-  ],
-  "hash": "786896181e3ce15a",
-  "ts": "2026-11-22"
+  "hash": "cc88072aaf6ba5c6",
+  "ts": "2027-01-02"
  },
  "https://selangorbar.org/content_dtl.php?id=101124": {
   "events": [],
@@ -3189,6 +1818,11 @@
   "hash": "20523a4cacce70cd",
   "ts": "2026-12-11"
  },
+ "https://tcd.ie/ssp/events/2026/philosophy-today-2027": {
+  "events": [],
+  "hash": "9425ee474d12dda0",
+  "ts": "2027-01-02"
+ },
  "https://thestar.com.my/starpicks/2026/11/27/championing-collective-guidance-for-ummah": {
   "events": [
    {
@@ -3225,138 +1859,10 @@
   "hash": "d82935039d80f385",
   "ts": "2026-12-18"
  },
- "https://threads.com/@fiasyaqist/post/Df0hq6lE0Cx/muslimah-kajang-bangi-semenyih-sekitarnyanak-belajar-cara-hidup-24-jam-dengan-su": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "28 November 2026 (Sabtu)",
-    "end_date": "2026-11-28",
-    "end_time": null,
-    "event_type": "ceramah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": "Malay",
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-28",
-    "start_time": "08:00",
-    "state": null,
-    "time_note": null,
-    "title": null,
-    "topic": "majlis ilmu tadabbur dan mengeratkan ukhuwah sesama Muslimat",
-    "venue": null
-   }
-  ],
-  "hash": "e568346fd462074b",
-  "ts": "2026-11-27"
- },
- "https://threads.com/@myjakim/post/Df8kFnLmU6c/days-to-go-iifa-the-countdown-begins-malaysia-will-proudly-host-the-th-session": {
-  "events": [
-   {
-    "address": null,
-    "city": "Putrajaya",
-    "confidence": "high",
-    "date_evidence": "30 November – 3 December 2026",
-    "end_date": "2026-12-03",
-    "end_time": null,
-    "event_type": "conference",
-    "in_klang_valley": true,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [],
-    "start_date": "2026-11-30",
-    "start_time": null,
-    "state": null,
-    "time_note": null,
-    "title": "27th Session of the International Islamic Fiqh Academy (IIFA)",
-    "topic": "International Islamic Fiqh Academy session bringing together Islamic scholars and experts",
-    "venue": "Putrajaya Marriott Hotel"
-   }
-  ],
-  "hash": "ad4e43de7de4d101",
-  "ts": "2026-11-27"
- },
- "https://threads.com/@pondokhabib/post/Df_UU-imeRo/jemputan-majlis-ilmu-program-pondok-turath-madani-yadim-menjemput-semua-untuk": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "low",
-    "date_evidence": "Ahad, 22 November 2026",
-    "end_date": "2026-11-22",
-    "end_time": null,
-    "event_type": "daurah",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": null,
-    "language": null,
-    "organizer": null,
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Ustaz Mohd Zhafran bin Abd Karim"
-    ],
-    "start_date": "2026-11-22",
-    "start_time": null,
-    "state": null,
-    "time_note": "Masa",
-    "title": "Daurah Ilmu Siri 2",
-    "topic": "Ilmu Islam",
-    "venue": null
-   }
-  ],
-  "hash": "de85093b1a15549b",
-  "ts": "2026-11-22"
- },
  "https://threads.com/@sacitycouncil/post/Dgrdo_tHzrD/permohonan-permit-buffet-ramadhan-majlis-bandaraya-shah-alam-mbsa-bagi-tahun": {
   "events": [],
   "hash": "091881a036d0b64a",
   "ts": "2026-12-18"
- },
- "https://threads.com/@yayasan.taalim/post/Df-0jE0gX1S/kelas-yayasan-talim-sabtu-november-kuliah-umum-tafaqquh-akidah-oleh-ust": {
-  "events": [
-   {
-    "address": null,
-    "city": null,
-    "confidence": "high",
-    "date_evidence": "SABTU, 21 NOVEMBER 2026",
-    "end_date": "2026-11-21",
-    "end_time": "09:45",
-    "event_type": "Kuliah Umum",
-    "in_klang_valley": null,
-    "is_free": null,
-    "is_islamic": true,
-    "is_online": false,
-    "language": "Malay",
-    "organizer": "Yayasan Ta'lim",
-    "price_text": null,
-    "registration_url": null,
-    "speakers": [
-     "Ust. Muhammad Asrie Sobri"
-    ],
-    "start_date": "2026-11-21",
-    "start_time": "08:15",
-    "state": null,
-    "time_note": null,
-    "title": "Kuliah Umum: Tafaqquh Akidah",
-    "topic": "Tafaqquh Akidah",
-    "venue": "Musolla"
-   }
-  ],
-  "hash": "d291ed5608f6213b",
-  "ts": "2026-11-22"
  },
  "https://tiktok.com/discover/cara-parking-masjid-wilayah-kuala-lumpur": {
   "events": [],
@@ -3373,30 +1879,15 @@
   "hash": "0ef077c0d23c0a9f",
   "ts": "2026-12-18"
  },
- "https://umexpert.um.edu.my/aghazali.html": {
+ "https://tripsapien.com/things-to-do/kuala-lumpur-my/january-2027": {
   "events": [],
-  "hash": "066703463532a163",
-  "ts": "2026-11-22"
- },
- "https://utc.my/rencana/kalendar-islam-2026-malaysia-tarikh-penting-and-takwim-hijrah-1447-1448-h": {
-  "events": [],
-  "hash": "4032d90c0755e4fe",
-  "ts": "2026-11-22"
+  "hash": "d58df5957c4bfa5c",
+  "ts": "2027-01-02"
  },
  "https://wadah.org.my/berita-konvensyen-dakwah-negara-2026-isu-sosial-umat": {
   "events": [],
   "hash": "e0d6ebd7acfc71ff",
   "ts": "2026-12-11"
- },
- "https://waset.org/financial-inclusion-conferences-in-november-2026-in-tokyo": {
-  "events": [],
-  "hash": "d648ac7bcdc0d949",
-  "ts": "2026-11-22"
- },
- "https://waset.org/islamic-education-conferences-in-november-2026-in-singapore": {
-  "events": [],
-  "hash": "06775d6b1a2b1668",
-  "ts": "2026-11-22"
  },
  "https://wisevoter.com/world/2026/11/30/iran-islamic-fiqh-conference-ai-judging-putrajaya": {
   "events": [],
@@ -3445,6 +1936,16 @@
   "events": [],
   "hash": "8c42dc276a1f9076",
   "ts": "2026-12-11"
+ },
+ "https://youtube.com/watch?v=22d2H3iwvjU": {
+  "events": [],
+  "hash": "f508acd9094be592",
+  "ts": "2027-01-02"
+ },
+ "https://youtube.com/watch?v=4sXNE0InaR4": {
+  "events": [],
+  "hash": "90a216c50e2411d2",
+  "ts": "2027-01-02"
  },
  "https://youtube.com/watch?v=BZpMmYl7jX4": {
   "events": [
@@ -3518,6 +2019,11 @@
   "hash": "b83424bf2b93ddc9",
   "ts": "2026-12-04"
  },
+ "https://youtube.com/watch?v=SkIifbGTNfg": {
+  "events": [],
+  "hash": "d3f610fccaae5b04",
+  "ts": "2027-01-02"
+ },
  "https://youtube.com/watch?v=hJCrT5EPWhs": {
   "events": [],
   "hash": "15ef75d1f1e03cec",
@@ -3586,6 +2092,39 @@
   ],
   "hash": "98d140e067e17565",
   "ts": "2026-12-18"
+ },
+ "https://youtube.com/watch?v=v_YubU5f0aE": {
+  "events": [
+   {
+    "address": null,
+    "city": "Nagpur",
+    "confidence": "medium",
+    "date_evidence": "Date: January 1, 2, and 3, 2027",
+    "end_date": "2027-01-03",
+    "end_time": null,
+    "event_type": "Seminar",
+    "in_klang_valley": false,
+    "is_free": null,
+    "is_islamic": true,
+    "is_online": false,
+    "language": null,
+    "organizer": null,
+    "price_text": null,
+    "registration_url": null,
+    "speakers": [
+     "Hazrat Allama Maulana Hassan Malik Noori Sahib"
+    ],
+    "start_date": "2027-01-01",
+    "start_time": null,
+    "state": "Maharashtra",
+    "time_note": null,
+    "title": "Fiqhi Seminar & All India Sunni Ijtema",
+    "topic": "Islamic teachings and scholarly topics",
+    "venue": "Nagpur, Maharashtra"
+   }
+  ],
+  "hash": "721f17b290a0b481",
+  "ts": "2027-01-02"
  },
  "https://youtube.com/watch?v=wPItZmdOmPM": {
   "events": [
